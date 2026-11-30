@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BROOM BROOM ops and City view</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/app.css">
+<style>
+  body { overflow: auto; }
+  .ops { display: grid; grid-template-columns: minmax(360px, 1.05fr) 1fr; gap: 0; min-height: 100vh; }
+  .ops-map { position: sticky; top: 0; height: 100vh; border-right: 1px solid var(--line); display: flex; flex-direction: column; }
+  .ops-map header { display: flex; align-items: center; gap: 12px; padding: 18px 22px; }
+  .ops-map header .brand { font-size: 17px; }
+  .ops-map header .clock { font-size: 15px; }
+  .ops-map svg { flex: 1; width: 100%; min-height: 0; }
+  .legend { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 14px; padding: 12px 22px 18px; color: var(--grey); font-size: 13px; background: var(--black); }
+  .ops-map svg { overflow: hidden; }
+  .legend i { display: inline-block; width: 16px; height: 12px; margin-right: 6px; vertical-align: -1px; border: 1px solid #8a8a8a; }
+  .panels { padding: 22px 26px 40px; display: grid; gap: 26px; align-content: start; }
+  h2 { margin: 0 0 4px; font-size: 20px; font-weight: 800; font-stretch: 112%; }
+  .panels .sub { margin-bottom: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+  th { text-align: right; color: var(--grey); font-weight: 500; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  td { text-align: right; padding: 7px 8px; border-bottom: 1px solid #1f1f1f; }
+  th:first-child, td:first-child { text-align: left; padding-left: 0; }
+  tr.hot td { color: var(--white); font-weight: 700; }
+  tr.cold td { color: var(--grey); }
+  .events { list-style: none; margin: 0; padding: 0; font-size: 13.5px; max-height: 360px; overflow: auto; }
+  .events li { display: grid; grid-template-columns: 46px 150px 1fr; gap: 10px; padding: 7px 0; border-bottom: 1px solid #1f1f1f; }
+  .events time, .events .ch { color: var(--grey); font-variant-numeric: tabular-nums; }
+  .events .ch b { color: var(--white); font-weight: 650; }
+  .tasks { list-style: none; padding: 0; margin: 0; }
+  .tasks li { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid #1f1f1f; }
+  .tasks li b { min-width: 52px; }
+  pre { margin: 0; padding: 14px; border: 1px solid var(--line); border-radius: 12px; font-size: 12.5px; line-height: 1.45; overflow: auto; white-space: pre-wrap; color: #d6d6d6; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .dlabel { font-size: .17px; }
+  .ops-map { position: sticky; }
+  .trip-now { position: absolute; left: 22px; bottom: 64px; display: flex; flex-direction: column; gap: 3px; padding: 12px 16px; border-radius: 14px; background: var(--white); color: var(--black); font-size: 14px; max-width: 340px; box-shadow: 0 10px 30px rgba(0,0,0,.6); }
+  .trip-now b { font-size: 15px; }
+  .trip-now .credit { align-self: flex-start; margin-top: 4px; background: var(--black); color: var(--white); }
+  .rlabel { font-size: .2px; fill: var(--white); font-weight: 800; paint-order: stroke; stroke: var(--black); stroke-width: .06px; }
+  @media (max-width: 900px) { .ops { grid-template-columns: 1fr; } .ops-map { position: relative; height: 70vh; } .two { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="ops">
+  <section class="ops-map">
+    <header>
+      <span class="brand"><span class="tyre mini"></span><span>BROOM BROOM</span></span>
+      <span class="sub">Ops and City view</span>
+      <span class="clock" id="clock">17:40</span>
+    </header>
+    <svg id="map" aria-label="Where cars are needed in the next 3 hours"></svg>
+    <div id="trip" class="trip-now" hidden></div>
+    <div class="legend">
+      <span><i style="background: repeating-linear-gradient(45deg,#000 0 4px,#bbb 4px 5px)"></i>Credit €1.50</span>
+      <span><i style="background: repeating-linear-gradient(45deg,#000 0 2.5px,#bbb 2.5px 3.5px)"></i>Credit €3</span>
+      <span><i style="background: repeating-linear-gradient(45deg,#000 0 1.2px,#ddd 1.2px 2.4px)"></i>Credit €5</span>
+      <span>White blocks: cars. Squares: car parks with live counts. Dots: open-air parking. Line: trip in progress. Numbers: R.</span>
+    </div>
+  </section>
+  <section class="panels">
+    <div>
+      <h2>Where cars are needed</h2>
+      <p class="sub" id="fcSub">R = expected trip starts in the next three hourly slots plus missed searches in the last hour, divided by cars there (an empty district counts as 1).</p>
+      <table id="fc"></table>
+    </div>
+    <div class="two">
+      <div>
+        <h2>Fleet</h2>
+        <p class="sub">Reported by each car's box.</p>
+        <table id="fleet"></table>
+      </div>
+      <div>
+        <h2>Tasks</h2>
+        <p class="sub">Made from box data and the forecast.</p>
+        <ul class="tasks" id="tasks"></ul>
+      </div>
+    </div>
+    <div>
+      <h2>What the car, app and payment provider reported</h2>
+      <p class="sub" id="queue"></p>
+      <ul class="events" id="events"></ul>
+    </div>
+    <div>
+      <h2>What the City receives</h2>
+      <p class="sub">Two separate feeds: counts for planning without personal data, and plates only for parking enforcement.</p>
+      <pre id="city"></pre>
+    </div>
+    <p class="small">Map and car-park data: Ville de Luxembourg, CC BY 4.0.</p>
+  </section>
+</main>
+<script type="module" src="/ops.js"></script>
+</body>
+</html>

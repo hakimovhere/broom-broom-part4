@@ -1,0 +1,438 @@
+{
+ "source": "Ville de Luxembourg, feed.vdl.lu/circulation/parking/feed.json, CC BY 4.0",
+ "snapshot": "Mon, 30 Nov 2026 12:02:00 +0100",
+ "carparks": [
+  {
+   "id": 20,
+   "name": "Adenauer",
+   "district": "kirchberg",
+   "lon": 6.157175,
+   "lat": 49.630363,
+   "total": 406,
+   "free": 406,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "Monday to Friday from 8:00 to 18:00: 0.50 euro per hour.\r",
+   "entrance": [
+    6.157185,
+    49.630087
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Auchan",
+   "district": "kirchberg",
+   "lon": 6.159885,
+   "lat": 49.633296,
+   "total": 0,
+   "free": 0,
+   "open": true,
+   "sensor_fault": true,
+   "tariff": "During the shopping center's opening hours:\r",
+   "entrance": [
+    6.170984,
+    49.632573
+   ]
+  },
+  {
+   "id": 27,
+   "name": "Bouillon",
+   "district": "hollerich",
+   "lon": 6.107143,
+   "lat": 49.599744,
+   "total": 2194,
+   "free": 13,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "24 heures de stationnement gratuit,\r",
+   "entrance": [
+    6.105659,
+    49.599804
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Brasserie",
+   "district": "clausen",
+   "lon": 6.142073,
+   "lat": 49.611949,
+   "total": 200,
+   "free": 173,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "Day rate :\r",
+   "entrance": [
+    6.142275,
+    49.612059
+   ]
+  },
+  {
+   "id": 42,
+   "name": "Campus Cents",
+   "district": "cents",
+   "lon": 6.164238,
+   "lat": 49.616771,
+   "total": 40,
+   "free": 19,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "From 7 a.m. to 5 p.m:\r",
+   "entrance": [
+    6.16434,
+    49.616632
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Coque",
+   "district": "kirchberg",
+   "lon": 6.15116,
+   "lat": 49.62433,
+   "total": 211,
+   "free": 0,
+   "open": true,
+   "sensor_fault": true,
+   "tariff": "From 7 a.m. to 5 p.m. during the week:\r",
+   "entrance": [
+    6.151242,
+    49.624342
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Erasme",
+   "district": "kirchberg",
+   "lon": 6.151508,
+   "lat": 49.622559,
+   "total": 322,
+   "free": 165,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "From 7 a.m. to 7 p.m. :\r",
+   "entrance": [
+    6.151462,
+    49.622511
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Fort Neipperg",
+   "district": "gare",
+   "lon": 6.135087,
+   "lat": 49.6021,
+   "total": 470,
+   "free": 179,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "From 7 a.m. to 5 p.m. :\r",
+   "entrance": [
+    6.13492,
+    49.602242
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Fort Wedell",
+   "district": "gare",
+   "lon": 6.129518,
+   "lat": 49.599891,
+   "total": 240,
+   "free": 65,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "From 7 a.m. to 5 p.m. :\r",
+   "entrance": [
+    6.129564,
+    49.599628
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Gare",
+   "district": "gare",
+   "lon": 6.132632,
+   "lat": 49.59801,
+   "total": 620,
+   "free": 0,
+   "open": true,
+   "sensor_fault": true,
+   "tariff": "From 7 a.m. to 7 p.m.: €2.00 per hour. From 7 p.m. to 7 a.m.: €1.00 per hour.",
+   "entrance": [
+    6.132734,
+    49.597918
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Gernsback",
+   "district": "kirchberg",
+   "lon": 6.174444,
+   "lat": 49.636166,
+   "total": 345,
+   "free": 218,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "1 hour :  1,40€\r",
+   "entrance": [
+    6.174476,
+    49.636168
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Glacis",
+   "district": "ville-haute",
+   "lon": 6.123708,
+   "lat": 49.616823,
+   "total": 1150,
+   "free": 1070,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "€1.00 per hour, Monday to Friday, 8 a.m. to 6 p.m.",
+   "entrance": [
+    6.122486,
+    49.615986
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Knuedler",
+   "district": "ville-haute",
+   "lon": 6.130014,
+   "lat": 49.610291,
+   "total": 606,
+   "free": 68,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "From 7 a.m. to 5 p.m. :\r",
+   "entrance": [
+    6.13004,
+    49.610294
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Luxembourg Sud B",
+   "district": "gasperich",
+   "lon": 6.129044,
+   "lat": 49.580272,
+   "total": 560,
+   "free": 0,
+   "open": true,
+   "sensor_fault": true,
+   "tariff": "24 hours of free parking. From the 25th hour of parking, the rate will be €10 per day.",
+   "entrance": [
+    6.129816,
+    49.579649
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Luxexpo",
+   "district": "kirchberg",
+   "lon": 6.173242,
+   "lat": 49.636242,
+   "total": 0,
+   "free": 0,
+   "open": true,
+   "sensor_fault": true,
+   "tariff": "From 7 a.m. to 9 p.m.\r",
+   "entrance": [
+    6.174519,
+    49.635443
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Martyrs",
+   "district": "gare",
+   "lon": 6.128982,
+   "lat": 49.605282,
+   "total": 183,
+   "free": 0,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "From 7 a.m. to 5 p.m. :\r",
+   "entrance": [
+    6.128959,
+    49.604818
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Monterey",
+   "district": "ville-haute",
+   "lon": 6.124042,
+   "lat": 49.610424,
+   "total": 310,
+   "free": 146,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "From 7 a.m. to 5 p.m. :\r",
+   "entrance": [
+    6.122352,
+    49.609996
+   ]
+  },
+  {
+   "id": 30,
+   "name": "Nobilis",
+   "district": "gare",
+   "lon": 6.134632,
+   "lat": 49.602453,
+   "total": 125,
+   "free": 42,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "30 minutes: 0,90 euro\r",
+   "entrance": [
+    6.134861,
+    49.602475
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Place de l'Europe",
+   "district": "kirchberg",
+   "lon": 6.142651,
+   "lat": 49.618997,
+   "total": 600,
+   "free": 405,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "Day rate (7am to 7pm):\r",
+   "entrance": [
+    6.14207,
+    49.619177
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Rocade",
+   "district": "gare",
+   "lon": 6.136815,
+   "lat": 49.604076,
+   "total": 155,
+   "free": 71,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "From 7 a.m. to 5 p.m. :\r",
+   "entrance": [
+    6.137858,
+    49.605428
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Rond Point Schuman",
+   "district": "limpertsberg",
+   "lon": 6.126428,
+   "lat": 49.617288,
+   "total": 222,
+   "free": 46,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "Saturday and Sunday: free.\r",
+   "entrance": [
+    6.125355,
+    49.617878
+   ]
+  },
+  {
+   "id": 36,
+   "name": "Royal-Hamilius",
+   "district": "ville-haute",
+   "lon": 6.124615,
+   "lat": 49.610391,
+   "total": 454,
+   "free": 211,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "From 7 a.m. to 5p.m.:\r",
+   "entrance": [
+    6.125144,
+    49.610461
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Saint-Esprit",
+   "district": "ville-haute",
+   "lon": 6.133641,
+   "lat": 49.608119,
+   "total": 200,
+   "free": 65,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "From 7 a.m. to 5p.m.:\r",
+   "entrance": [
+    6.132668,
+    49.608445
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Stade",
+   "district": "belair",
+   "lon": 6.108344,
+   "lat": 49.614382,
+   "total": 400,
+   "free": 395,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "Saturday and Sunday: free.\r",
+   "entrance": [
+    6.108499,
+    49.614171
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Stade de Luxembourg",
+   "district": "cessange",
+   "lon": 6.110952,
+   "lat": 49.577398,
+   "total": 1824,
+   "free": 133,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "24 hours free parking, from the 25th hour of parking, the rate will be €10 per day.",
+   "entrance": [
+    6.109804,
+    49.577741
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Théâtre",
+   "district": "ville-haute",
+   "lon": 6.131021,
+   "lat": 49.61291,
+   "total": 450,
+   "free": 95,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "From 7 a.m. to 5p.m.:\r",
+   "entrance": [
+    6.130578,
+    49.612989
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Trois Glands",
+   "district": "kirchberg",
+   "lon": 6.142335,
+   "lat": 49.617036,
+   "total": 450,
+   "free": 392,
+   "open": true,
+   "sensor_fault": false,
+   "tariff": "Day rate (7 a.m. to 7 p.m.) :\r",
+   "entrance": [
+    6.142307,
+    49.617063
+   ]
+  }
+ ]
+}

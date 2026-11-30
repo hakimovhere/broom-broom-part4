@@ -1,0 +1,11 @@
+# Render Blueprint: a free web service that runs the prototype.
+services:
+  - type: web
+    name: broom-broom
+    runtime: python
+    plan: free
+    buildCommand: echo "Standard library only, nothing to install"
+    startCommand: python3 server.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7

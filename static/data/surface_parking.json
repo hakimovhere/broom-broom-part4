@@ -1,0 +1,935 @@
+{
+"source": "Ville de Luxembourg, Parking en surface (maps.vdl.lu OPENDATA, CC BY 4.0)",
+"spots": [
+{
+"id": 4,
+"name": "Rue de Kirchberg",
+"lon": 6.135619,
+"lat": 49.628334
+},
+{
+"id": 5,
+"name": "Avenue de la Faïencerie",
+"lon": 6.111844,
+"lat": 49.621841
+},
+{
+"id": 6,
+"name": "Avenue Victor Hugo",
+"lon": 6.123182,
+"lat": 49.620653
+},
+{
+"id": 10,
+"name": "Rue de Rollingergrund",
+"lon": 6.105946,
+"lat": 49.619331
+},
+{
+"id": 11,
+"name": "Place de France",
+"lon": 6.106251,
+"lat": 49.606602
+},
+{
+"id": 12,
+"name": "Avenue Gaston Diderich",
+"lon": 6.105221,
+"lat": 49.609424
+},
+{
+"id": 14,
+"name": "Rue de la Barrière",
+"lon": 6.09712,
+"lat": 49.603006
+},
+{
+"id": 15,
+"name": "Rue de Merl",
+"lon": 6.094432,
+"lat": 49.602575
+},
+{
+"id": 16,
+"name": "Rue de St Hubert",
+"lon": 6.093321,
+"lat": 49.602949
+},
+{
+"id": 17,
+"name": "Rue de Strassen",
+"lon": 6.091004,
+"lat": 49.607149
+},
+{
+"id": 18,
+"name": "Rue de Strassen",
+"lon": 6.093617,
+"lat": 49.605892
+},
+{
+"id": 20,
+"name": "Avenue du X Septembre",
+"lon": 6.106844,
+"lat": 49.606392
+},
+{
+"id": 21,
+"name": "Rue Marguerite de Brabant",
+"lon": 6.107936,
+"lat": 49.603985
+},
+{
+"id": 22,
+"name": "Rue de Bragance",
+"lon": 6.112445,
+"lat": 49.604097
+},
+{
+"id": 23,
+"name": "Route d'Esch",
+"lon": 6.119584,
+"lat": 49.606078
+},
+{
+"id": 24,
+"name": "Place de Nancy",
+"lon": 6.118447,
+"lat": 49.603437
+},
+{
+"id": 26,
+"name": "Rue de Hollerich",
+"lon": 6.119577,
+"lat": 49.599197
+},
+{
+"id": 27,
+"name": "Place Sts Pierre et Paul",
+"lon": 6.118302,
+"lat": 49.598535
+},
+{
+"id": 28,
+"name": "Route d'Esch",
+"lon": 6.117181,
+"lat": 49.597167
+},
+{
+"id": 29,
+"name": "Rue de Hollerich",
+"lon": 6.127983,
+"lat": 49.598597
+},
+{
+"id": 31,
+"name": "Rue de Hollerich",
+"lon": 6.123456,
+"lat": 49.599087
+},
+{
+"id": 32,
+"name": "Rue Jean-Baptiste Merkels",
+"lon": 6.122542,
+"lat": 49.599489
+},
+{
+"id": 33,
+"name": "Rue Abbé François Lascombes",
+"lon": 6.121281,
+"lat": 49.594165
+},
+{
+"id": 34,
+"name": "Rue Abbé François Lascombes",
+"lon": 6.123909,
+"lat": 49.594101
+},
+{
+"id": 35,
+"name": "Rue Abbé François Lascombes",
+"lon": 6.125012,
+"lat": 49.594035
+},
+{
+"id": 36,
+"name": "Rue Gioacchino Rossini",
+"lon": 6.126168,
+"lat": 49.593495
+},
+{
+"id": 37,
+"name": "Rue de Gasperich",
+"lon": 6.122557,
+"lat": 49.591379
+},
+{
+"id": 38,
+"name": "Rue de Gasperich",
+"lon": 6.123678,
+"lat": 49.591372
+},
+{
+"id": 39,
+"name": "Mühlenweg",
+"lon": 6.126949,
+"lat": 49.591711
+},
+{
+"id": 40,
+"name": "Mühlenweg",
+"lon": 6.129674,
+"lat": 49.593561
+},
+{
+"id": 41,
+"name": "Rue Jacques Stas",
+"lon": 6.129722,
+"lat": 49.591479
+},
+{
+"id": 42,
+"name": "Rue Artistide Briand",
+"lon": 6.125618,
+"lat": 49.589983
+},
+{
+"id": 43,
+"name": "Rue Artistide Briand",
+"lon": 6.125463,
+"lat": 49.589838
+},
+{
+"id": 44,
+"name": "Route de Thionville",
+"lon": 6.142228,
+"lat": 49.589103
+},
+{
+"id": 45,
+"name": "Place de Durbuy",
+"lon": 6.139528,
+"lat": 49.589855
+},
+{
+"id": 46,
+"name": "Rue du Cimetière",
+"lon": 6.141355,
+"lat": 49.590464
+},
+{
+"id": 47,
+"name": "Place St Willibrord",
+"lon": 6.140598,
+"lat": 49.593791
+},
+{
+"id": 49,
+"name": "Dernier Sol",
+"lon": 6.135816,
+"lat": 49.596304
+},
+{
+"id": 50,
+"name": "Rue des Ardennes",
+"lon": 6.135527,
+"lat": 49.59699
+},
+{
+"id": 52,
+"name": "Rue Gabriel Lippmann",
+"lon": 6.142964,
+"lat": 49.59924
+},
+{
+"id": 53,
+"name": "Rue Auguste Charles",
+"lon": 6.143818,
+"lat": 49.600071
+},
+{
+"id": 54,
+"name": "Rue Pierre Hentges",
+"lon": 6.138303,
+"lat": 49.601368
+},
+{
+"id": 55,
+"name": "Place Virchow",
+"lon": 6.139593,
+"lat": 49.602002
+},
+{
+"id": 56,
+"name": "Rue des Gaulois",
+"lon": 6.137304,
+"lat": 49.60157
+},
+{
+"id": 57,
+"name": "Rue du Grünewald",
+"lon": 6.174302,
+"lat": 49.626014
+},
+{
+"id": 58,
+"name": "Rue du Kiem",
+"lon": 6.164375,
+"lat": 49.623513
+},
+{
+"id": 59,
+"name": "Rue du Kiem",
+"lon": 6.165819,
+"lat": 49.62575
+},
+{
+"id": 60,
+"name": "Rue Gabriel de Marie",
+"lon": 6.165622,
+"lat": 49.619187
+},
+{
+"id": 61,
+"name": "Rue Gabriel de Marie",
+"lon": 6.166898,
+"lat": 49.619167
+},
+{
+"id": 62,
+"name": "Rue Robert Bruch",
+"lon": 6.164791,
+"lat": 49.618596
+},
+{
+"id": 64,
+"name": "Allée des Châtaigniers",
+"lon": 6.174784,
+"lat": 49.613428
+},
+{
+"id": 65,
+"name": "Allée des Châtaigniers",
+"lon": 6.177055,
+"lat": 49.61436
+},
+{
+"id": 66,
+"name": "Rue de la Montagne",
+"lon": 6.168046,
+"lat": 49.609932
+},
+{
+"id": 67,
+"name": "Am Haff",
+"lon": 6.167941,
+"lat": 49.609655
+},
+{
+"id": 68,
+"name": "Rue de Hamm",
+"lon": 6.165754,
+"lat": 49.609659
+},
+{
+"id": 69,
+"name": "Rue de Hamm",
+"lon": 6.16084,
+"lat": 49.610013
+},
+{
+"id": 71,
+"name": "Rue de Trèves",
+"lon": 6.145626,
+"lat": 49.612214
+},
+{
+"id": 73,
+"name": "Rue de la Tour Jacob",
+"lon": 6.142952,
+"lat": 49.611893
+},
+{
+"id": 74,
+"name": "Plateau Altmünster",
+"lon": 6.140908,
+"lat": 49.612969
+},
+{
+"id": 75,
+"name": "Rue de Trèves",
+"lon": 6.145309,
+"lat": 49.611818
+},
+{
+"id": 76,
+"name": "Rue de Clausen",
+"lon": 6.145356,
+"lat": 49.614376
+},
+{
+"id": 77,
+"name": "Rue de Clausen",
+"lon": 6.145534,
+"lat": 49.614785
+},
+{
+"id": 78,
+"name": "Rue de Neudorf",
+"lon": 6.162334,
+"lat": 49.621464
+},
+{
+"id": 79,
+"name": "Rue de Neudorf",
+"lon": 6.163003,
+"lat": 49.62131
+},
+{
+"id": 80,
+"name": "Boulevard Charles Simonis",
+"lon": 6.162885,
+"lat": 49.619308
+},
+{
+"id": 82,
+"name": "Boulevard Charles Simonis",
+"lon": 6.160014,
+"lat": 49.618287
+},
+{
+"id": 84,
+"name": "Rue Lavoisier",
+"lon": 6.141581,
+"lat": 49.60469
+},
+{
+"id": 85,
+"name": "Rue Mathias Hardt",
+"lon": 6.130447,
+"lat": 49.606669
+},
+{
+"id": 88,
+"name": "Rue Munster",
+"lon": 6.135764,
+"lat": 49.610313
+},
+{
+"id": 89,
+"name": "Rue Laurent Menager",
+"lon": 6.131212,
+"lat": 49.616308
+},
+{
+"id": 90,
+"name": "Place François-Joseph Dargent",
+"lon": 6.129511,
+"lat": 49.627302
+},
+{
+"id": 91,
+"name": "Rue Emile Metz",
+"lon": 6.130551,
+"lat": 49.628929
+},
+{
+"id": 92,
+"name": "Rue Sigismond",
+"lon": 6.137493,
+"lat": 49.597768
+},
+{
+"id": 95,
+"name": "Rue de Gasperich",
+"lon": 6.125063,
+"lat": 49.591387
+},
+{
+"id": 99,
+"name": "Rue des Sept-Fontaines",
+"lon": 6.101484,
+"lat": 49.627356
+},
+{
+"id": 100,
+"name": "Rue de Rollingergrund",
+"lon": 6.103768,
+"lat": 49.625242
+},
+{
+"id": 101,
+"name": "Rue de Bouillon",
+"lon": 6.115089,
+"lat": 49.598845
+},
+{
+"id": 102,
+"name": "Rue St Joseph",
+"lon": 6.106755,
+"lat": 49.590426
+},
+{
+"id": 103,
+"name": "Place de Roedgen",
+"lon": 6.10533,
+"lat": 49.591184
+},
+{
+"id": 104,
+"name": "Rue Nicolas Hein",
+"lon": 6.138506,
+"lat": 49.634538
+},
+{
+"id": 107,
+"name": "Rue Schetzel",
+"lon": 6.136687,
+"lat": 49.629463
+},
+{
+"id": 108,
+"name": "Rue des Sources",
+"lon": 6.135818,
+"lat": 49.629449
+},
+{
+"id": 109,
+"name": "Rue de Kirchberg",
+"lon": 6.139493,
+"lat": 49.628001
+},
+{
+"id": 110,
+"name": "Rue de Kirchberg",
+"lon": 6.140052,
+"lat": 49.627945
+},
+{
+"id": 111,
+"name": "Rue Henri Lamormesnil",
+"lon": 6.13504,
+"lat": 49.628542
+},
+{
+"id": 112,
+"name": "Rue Henri Lamormesnil",
+"lon": 6.133821,
+"lat": 49.627038
+},
+{
+"id": 113,
+"name": "Rue Henri Lamormesnil",
+"lon": 6.133377,
+"lat": 49.626679
+},
+{
+"id": 114,
+"name": "Rue d'Eich",
+"lon": 6.132255,
+"lat": 49.629663
+},
+{
+"id": 115,
+"name": "Rue Auguste Laval",
+"lon": 6.132518,
+"lat": 49.628932
+},
+{
+"id": 116,
+"name": "Rue Auguste Laval",
+"lon": 6.131464,
+"lat": 49.628723
+},
+{
+"id": 117,
+"name": "Place François-Joseph Dargent",
+"lon": 6.13078,
+"lat": 49.627857
+},
+{
+"id": 119,
+"name": "Rue de Bridel",
+"lon": 6.109757,
+"lat": 49.63225
+},
+{
+"id": 120,
+"name": "Rue de Bridel",
+"lon": 6.111598,
+"lat": 49.632169
+},
+{
+"id": 121,
+"name": "Rue Albert Unden",
+"lon": 6.114427,
+"lat": 49.628263
+},
+{
+"id": 122,
+"name": "Montée des Tilleuls",
+"lon": 6.104808,
+"lat": 49.623821
+},
+{
+"id": 123,
+"name": "Place Maurice Pescatore",
+"lon": 6.107959,
+"lat": 49.61923
+},
+{
+"id": 125,
+"name": "Rue Joseph Hansen",
+"lon": 6.11719,
+"lat": 49.618257
+},
+{
+"id": 127,
+"name": "Rue Belle-Vue",
+"lon": 6.127705,
+"lat": 49.623087
+},
+{
+"id": 128,
+"name": "Rue Belle-Vue",
+"lon": 6.127778,
+"lat": 49.62246
+},
+{
+"id": 130,
+"name": "Route d'Arlon",
+"lon": 6.103469,
+"lat": 49.615841
+},
+{
+"id": 131,
+"name": "Place des Pays-Bas",
+"lon": 6.107217,
+"lat": 49.612878
+},
+{
+"id": 132,
+"name": "Rue de l'Ouest",
+"lon": 6.096444,
+"lat": 49.615362
+},
+{
+"id": 133,
+"name": "Place Winston Churchill",
+"lon": 6.119176,
+"lat": 49.611476
+},
+{
+"id": 134,
+"name": "Place de Liège",
+"lon": 6.108125,
+"lat": 49.608636
+},
+{
+"id": 135,
+"name": "Avenue du X Septembre",
+"lon": 6.110976,
+"lat": 49.6074
+},
+{
+"id": 137,
+"name": "Rue d'Anvers",
+"lon": 6.126671,
+"lat": 49.601916
+},
+{
+"id": 138,
+"name": "Rue Laurent Menager",
+"lon": 6.131862,
+"lat": 49.621763
+},
+{
+"id": 139,
+"name": "Rue des Tanneurs",
+"lon": 6.132702,
+"lat": 49.621232
+},
+{
+"id": 140,
+"name": "Rue Laurent Menager",
+"lon": 6.130945,
+"lat": 49.617071
+},
+{
+"id": 141,
+"name": "Rue du Pont",
+"lon": 6.132728,
+"lat": 49.615687
+},
+{
+"id": 143,
+"name": "Rue Vauban",
+"lon": 6.135403,
+"lat": 49.61414
+},
+{
+"id": 144,
+"name": "Rue Munster",
+"lon": 6.13555,
+"lat": 49.608443
+},
+{
+"id": 145,
+"name": "Bisserweg",
+"lon": 6.136937,
+"lat": 49.608435
+},
+{
+"id": 146,
+"name": "Bisserweg",
+"lon": 6.137395,
+"lat": 49.60791
+},
+{
+"id": 148,
+"name": "Rue St. Quirin",
+"lon": 6.136442,
+"lat": 49.606414
+},
+{
+"id": 149,
+"name": "Place Emile Mousel",
+"lon": 6.143598,
+"lat": 49.613401
+},
+{
+"id": 150,
+"name": "Rue de la Tour Jacob",
+"lon": 6.143803,
+"lat": 49.612241
+},
+{
+"id": 151,
+"name": "Rue de la Tour Jacob",
+"lon": 6.143947,
+"lat": 49.612414
+},
+{
+"id": 552,
+"name": "Rue de Beggen",
+"lon": 6.128909,
+"lat": 49.643658
+},
+{
+"id": 553,
+"name": "Rue de Marville",
+"lon": 6.127627,
+"lat": 49.644296
+},
+{
+"id": 555,
+"name": "Rue Coudenhove-Kalergi",
+"lon": 6.160392,
+"lat": 49.626511
+},
+{
+"id": 556,
+"name": "Rue des Sept-Fontaines",
+"lon": 6.100294,
+"lat": 49.627295
+},
+{
+"id": 557,
+"name": "Rue des Sports",
+"lon": 6.095164,
+"lat": 49.58049
+},
+{
+"id": 558,
+"name": "Rue du Kiem",
+"lon": 6.16603,
+"lat": 49.625799
+},
+{
+"id": 952,
+"name": "Rue Henri Dunant",
+"lon": 6.134638,
+"lat": 49.647229
+},
+{
+"id": 953,
+"name": "Rue des Hauts-Fourneaux",
+"lon": 6.13688,
+"lat": 49.641958
+},
+{
+"id": 954,
+"name": "Boulevard Jules Salentiny",
+"lon": 6.155926,
+"lat": 49.615442
+},
+{
+"id": 955,
+"name": "Rue Auguste Charles",
+"lon": 6.144475,
+"lat": 49.600442
+},
+{
+"id": 956,
+"name": "Rue des Sports",
+"lon": 6.094158,
+"lat": 49.580471
+},
+{
+"id": 957,
+"name": "Rue de la Forêt",
+"lon": 6.10639,
+"lat": 49.589302
+},
+{
+"id": 958,
+"name": "Rue Verte",
+"lon": 6.107704,
+"lat": 49.589276
+},
+{
+"id": 959,
+"name": "Rue St Joseph",
+"lon": 6.106808,
+"lat": 49.590091
+},
+{
+"id": 961,
+"name": "Rue de Neudorf",
+"lon": 6.157658,
+"lat": 49.61929
+},
+{
+"id": 962,
+"name": "Rue des Sept-Arpents",
+"lon": 6.118752,
+"lat": 49.631143
+},
+{
+"id": 963,
+"name": "Rue Paul Palgen",
+"lon": 6.16494,
+"lat": 49.635101
+},
+{
+"id": 1352,
+"name": "Rue de Rollingergrund",
+"lon": 6.106061,
+"lat": 49.622988
+},
+{
+"id": 2152,
+"name": "Rue Louis Deny",
+"lon": 6.116424,
+"lat": 49.617599
+},
+{
+"id": 2953,
+"name": "Adenauer",
+"lon": 6.15721,
+"lat": 49.630431
+},
+{
+"id": 2954,
+"name": "Glacis",
+"lon": 6.12416,
+"lat": 49.616918
+},
+{
+"id": 3353,
+"name": "Coque",
+"lon": 6.15213,
+"lat": 49.624628
+},
+{
+"id": 3354,
+"name": "Luxexpo",
+"lon": 6.173265,
+"lat": 49.636232
+},
+{
+"id": 3754,
+"name": "Rue Henri Vannerus",
+"lon": 6.141853,
+"lat": 49.596708
+},
+{
+"id": 3755,
+"name": "Rue des Sources",
+"lon": 6.136993,
+"lat": 49.630697
+},
+{
+"id": 3756,
+"name": "Rue Walter Colling",
+"lon": 6.167503,
+"lat": 49.610944
+},
+{
+"id": 3757,
+"name": "Rue de l'Abattoir",
+"lon": 6.115962,
+"lat": 49.60142
+},
+{
+"id": 3758,
+"name": "Ale Wee",
+"lon": 6.162237,
+"lat": 49.6215
+},
+{
+"id": 3759,
+"name": "Bouillon",
+"lon": 6.109797,
+"lat": 49.599671
+},
+{
+"id": 3760,
+"name": "Rue Goethe",
+"lon": 6.129133,
+"lat": 49.606756
+},
+{
+"id": 3761,
+"name": "Rue Auguste Laval",
+"lon": 6.131851,
+"lat": 49.628612
+},
+{
+"id": 3762,
+"name": "Rue d'Orange",
+"lon": 6.115399,
+"lat": 49.607954
+},
+{
+"id": 3763,
+"name": "Rue des Trèves",
+"lon": 6.164623,
+"lat": 49.616625
+},
+{
+"id": 3764,
+"name": "Boulevard de Kockelscheuer",
+"lon": 6.12872,
+"lat": 49.585509
+},
+{
+"id": 3765,
+"name": "Rue Andrea Costa-Delvaux",
+"lon": 6.163016,
+"lat": 49.634575
+},
+{
+"id": 3766,
+"name": "Rue de Mühlenbach",
+"lon": 6.11775,
+"lat": 49.629066
+},
+{
+"id": 4161,
+"name": "Route de Longwy",
+"lon": 6.093488,
+"lat": 49.604069
+}
+]
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>BROOM BROOM</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- Splash: the logo drives in, tyres roll, smoke behind the wheels -->
+  <section id="splash" aria-label="BROOM BROOM">
+    <div class="logo" id="logo">
+      <div class="word" data-word="1"><span class="speed" aria-hidden="true"><i></i><i></i><i></i></span><span class="l">BR</span><span class="tyre"></span><span class="tyre"></span><span class="l">M</span></div>
+      <div class="word" data-word="2"><span class="speed" aria-hidden="true"><i></i><i></i><i></i></span><span class="l">BR</span><span class="tyre"></span><span class="tyre"></span><span class="l">M</span></div>
+    </div>
+    <p class="tagline">One-way car sharing in Luxembourg City</p>
+    <div id="smoke" aria-hidden="true"></div>
+  </section>
+
+  <!-- Map and top bar -->
+  <header id="topbar" hidden>
+    <button class="brand" id="brandBtn" aria-label="Show the whole city"><span class="tyre mini"></span><span>BROOM BROOM</span></button>
+    <span class="clock" id="clock" title="Demo clock">17:40</span>
+    <button class="iconbtn" id="menuBtn" aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </header>
+  <div id="navcard" hidden aria-live="polite"></div>
+  <div id="signalBanner" hidden>No mobile signal. Unlocking and ending trips still work over Bluetooth.</div>
+  <svg id="map" aria-label="Map of Luxembourg City's 24 districts"></svg>
+
+  <!-- One bottom sheet carries the whole flow -->
+  <section id="sheet" hidden aria-live="polite"></section>
+
+  <!-- Full screens: sign-up, wallet, data, menu -->
+  <section id="screen" hidden></section>
+
+  <!-- How a price, time or credit was calculated -->
+  <section id="calc" hidden aria-label="How we calculated this"></section>
+
+  <!-- Demo controls (for presenting) -->
+  <section id="demo" hidden aria-label="Demo controls"></section>
+
+  <div id="toast" role="status" hidden></div>
+</div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
