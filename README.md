@@ -2,7 +2,7 @@
 
 Working prototype for Part 4 (Technology and Data) of our DTF5 hackathon project. It has two parts: the customer app, which runs in a phone layout, and the ops and City view.
 
-**Live demo:** _link added once it is hosted_ (open `/ops` on the same address for the ops view)
+**Live demo:** https://broom-broom.onrender.com (customer app) and https://broom-broom.onrender.com/ops (ops and City view). Nothing to install. The free hosting sleeps after 15 minutes without visitors, so the first visit after that takes about a minute.
 
 ## Run it on your computer
 

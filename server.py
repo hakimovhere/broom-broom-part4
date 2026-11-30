@@ -312,10 +312,21 @@ HOURLY = _hourly()
 SCENARIO_TIME = 17 * 60 + 40   # the worked example: Monday, 17:40
 
 
+def lux_now():
+    """Luxembourg time, wherever the server runs (hosting services use UTC)."""
+    try:
+        from datetime import datetime
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("Europe/Luxembourg"))
+    except Exception:
+        from datetime import datetime
+        return datetime.now()
+
+
 def real_minutes():
-    """Minutes since midnight on this computer's clock (Luxembourg time when run there)."""
-    t = time.localtime()
-    return t.tm_hour * 60 + t.tm_min
+    """Minutes since midnight, Luxembourg time."""
+    t = lux_now()
+    return t.hour * 60 + t.minute
 START_POINT = (6.1220, 49.5810)  # the user, near Cloche d'Or
 
 # 12 cars: the starting fleet (see the report, "How many cars to start with").
@@ -797,7 +808,7 @@ def public_state():
         cars.append({**c, "walk": walk_min(me, (c["lon"], c["lat"]))})
     return {
         "time": now_label(), "minutes": S["time"], "clock": S["clock"],
-        "day": time.strftime("%A") if S["clock"] == "real" else "Monday", "settings": S["settings"], "user": S["user"], "me": S["me"],
+        "day": lux_now().strftime("%A") if S["clock"] == "real" else "Monday", "settings": S["settings"], "user": S["user"], "me": S["me"],
         "my_district": my_district, "cars": cars, "trip": S["trip"], "receipts": S["receipts"][-5:],
         "wallet": S["wallet"], "forecast": fc, "carparks": parks, "parking_source": source,
         "live_fetched": LIVE["fetched"], "live_time": LIVE["time"], "live_error": LIVE["error"], "snapshot_time": SNAPSHOT["snapshot"],
